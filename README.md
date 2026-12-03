@@ -3,14 +3,22 @@
 
 An end-to-end Business Intelligence project built in **Microsoft Power BI** using the DataCo SMART Supply Chain dataset. The project brings commercial and logistics performance into one interactive executive report so users can explore sales, profitability, customer demand and delivery reliability.
 
-## Repository contents
+## Dashboard Preview
 
-| File | Description |
+![DataCo Power BI dashboard](screenshots/Screenshot%202026-12-03%20195710.png)
+
+[Open the full-size dashboard screenshot](screenshots/Screenshot%202026-12-03%20195710.png)
+
+## Repository Contents
+
+| File or folder | Description |
 |---|---|
-| [`dashboard.pbix`](dashboard.pbix) | Power BI report file containing the **Executive Overview** dashboard. Open it with Power BI Desktop. |
-| [Project report (PDF)](<DataCo_Final_Assignment%20(1).pdf>) | 20-page report documenting the workflow, data model, DAX measures, dashboard design, findings and recommendations. |
+| [Project report (PDF)](DataCo_REPORT.pdf) | Written project report. |
+| [Dataset archive (ZIP)](Datasets.zip) | Uploaded dataset files used for the analysis. |
+| [Dashboard file](Dashboard.pbix) | Power BI report file. **Note:** the current uploaded file is only 2 bytes and is not a usable Power BI report yet. Please download/re-upload the original `.pbix` file. |
+| [Screenshots](screenshots/) | Dashboard screenshot previews. |
 
-## Project objectives
+## Project Objectives
 
 - Prepare and profile the source data using Power Query.
 - Build a star-schema data model for analytical reporting.
@@ -34,7 +42,7 @@ Authors: Fabian Constante, Fernando Silva and António Pereira (2019), Mendeley 
 
 The fact-table grain is one order item. Repeated order IDs are valid and are counted distinctly for order-level measures.
 
-## Tools and workflow
+## Tools and Workflow
 
 - **Microsoft Power BI Desktop** — data modeling, DAX and report development
 - **Power Query** — data profiling, cleaning, transformations and dimension preparation
@@ -42,7 +50,7 @@ The fact-table grain is one order item. Repeated order IDs are valid and are cou
 
 Workflow: source data → Power Query transformation → dimension tables → relationships → DAX measures → dashboard → findings and recommendations.
 
-## Data model
+## Data Model
 
 The model uses `Fact_SupplyChain` as the central fact table, with active one-to-many relationships from:
 
@@ -53,7 +61,7 @@ The model uses `Fact_SupplyChain` as the central fact table, with active one-to-
 
 The fact table retains its order-item grain; it is not deduplicated by Order ID.
 
-## Dashboard contents
+## Dashboard Contents
 
 The **Executive Overview** report page includes:
 
@@ -66,7 +74,7 @@ The **Executive Overview** report page includes:
 - Top five product categories by net sales
 - Slicers for Year, Market and Customer Segment
 
-## Selected findings — 2015 filter
+## Selected Findings — 2015 Filter
 
 The following figures apply specifically to **2015**, with Market and Customer Segment set to All. They are recorded transaction measures, not audited realized revenue.
 
@@ -86,18 +94,17 @@ Additional observations from the 2015 analysis:
 - Fishing was the highest net-sales product category, at approximately **$2.24 million**.
 - First Class shipments showed a **100% late-delivery rate** in the 2015 analysis; this is a signal to investigate service commitments and shipment records, not proof of a cause.
 
-### Important KPI definition
+### Important KPI Definition
 
 The 2015 late-delivery KPI is **11,431 late orders / 19,995 eligible non-canceled orders = 57.17%**. The delivery-status donut includes all 20,904 orders, including 909 canceled-shipping orders, so its late share uses a different denominator.
 
-## How to open the dashboard
+## How to Use the Project
 
-1. Download [`dashboard.pbix`](dashboard.pbix) from this repository.
-2. Open the file in **Microsoft Power BI Desktop**.
-3. Use the Year, Market and Customer Segment slicers to explore the report.
-4. Clear slicer selections to return to the overall report context.
+1. Read [the project report](DataCo_REPORT.pdf) for the workflow, model, measures, findings and recommendations.
+2. Download [the dataset archive](Datasets.zip) if you want to inspect the source files.
+3. Open the dashboard screenshot in the [screenshots folder](screenshots/).
 
-The report file is provided as a Power BI artifact; a Power BI Desktop installation is required to interact with it.
+**Power BI file note:** replace `Dashboard.pbix` with the original exported Power BI report. The file currently in the repository is only 2 bytes, so it cannot be opened as a valid dashboard.
 
 ## Recommendations
 

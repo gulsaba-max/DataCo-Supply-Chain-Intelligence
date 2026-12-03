@@ -8,7 +8,7 @@ An end-to-end Business Intelligence project built in **Microsoft Power BI** usin
 | File | Description |
 |---|---|
 | [`dashboard.pbix`](dashboard.pbix) | Power BI report file containing the **Executive Overview** dashboard. Open it with Power BI Desktop. |
-| [`DataCo_Final_Assignment (1).pdf`](%22DataCo_Final_Assignment%20(1).pdf) | 20-page project report documenting the workflow, data model, DAX measures, dashboard design, findings and recommendations. |
+| [Project report (PDF)](<DataCo_Final_Assignment%20(1).pdf>) | 20-page report documenting the workflow, data model, DAX measures, dashboard design, findings and recommendations. |
 
 ## Project objectives
 
@@ -40,7 +40,7 @@ The fact-table grain is one order item. Repeated order IDs are valid and are cou
 - **Power Query** — data profiling, cleaning, transformations and dimension preparation
 - **DAX** — calculated columns, KPIs and time-intelligence measures
 
-Workflow: source data → Power Query transformation → dimension tables → relationships → DAX measures → interactive dashboard → findings and recommendations.
+Workflow: source data → Power Query transformation → dimension tables → relationships → DAX measures → dashboard → findings and recommendations.
 
 ## Data model
 
